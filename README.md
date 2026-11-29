@@ -20,4 +20,8 @@ My focus has been on Programming for Time Series Forecasting using Machine Learn
 
 Especially Data Science projects focused on financial markets and derivatives;
 
+## Projects
+
+- [Credit Risk Modeling in Python](https://github.com/ThiagoLaMaia/credit-risk-modeling-python): end-to-end PD model (logistic regression, XGBoost, WoE scorecard, calibration, KS/Gini/PSI) with a 60-page handout.
+
 Learn more about me at[www.linkedin.com/in/thiago-l-a-maia-msc-36251487/](www.linkedin.com/in/thiago-l-a-maia-msc-36251487/
