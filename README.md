@@ -14,7 +14,7 @@ Then i save result to [assets/github.gif](assets/github.gif)
 -->
 Hello, I'm Thiago.
 
-I am an Economist and Quantitative Researcher with a Bachelor's from PUCSP and a Master's degree in Applied Economics from UNESP/FCLAR.
+I am an Economist and Quantitative Researcher with a Bachelor's from PUCSP and a Master's degree from UNESP/FCLAR.
 
 My focus has been on Programming for Time Series Forecasting, Credit Risk Modelling using Machine Learning and Deep Learning;
 
